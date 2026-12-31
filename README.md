@@ -8,7 +8,7 @@ BootsFaces-OSP
 BootsFaces - Open Source Project
 
 [![License](https://img.shields.io/:license-Apache2-blue.svg)](http://www.apache.org/licenses/LICENSE-2.0)
-[![Maven Central](https://maven-badges.herokuapp.com/maven-central/net.bootsfaces/bootsfaces/badge.svg)](https://maven-badges.herokuapp.com/maven-central/net.bootsfaces/bootsfaces)
+[![Maven Central](https://img.shields.io/maven-central/v/net.bootsfaces/bootsfaces)](https://central.sonatype.com/artifact/net.bootsfaces/bootsfaces)
 
 This is the next gen JSF Framework that takes the best from Bootstrap 3 and jQuery UI to let you develop Front-end Enterprise Applications fast and easy.
 
